@@ -17,9 +17,41 @@ body {
     text-align: center;
 }
 
-.menu {
+/*MENU LATERAL - INICIO*/
+.menu-lateral {
     background-color: #1f3c4d;
-    padding: 15px 0;
+    
+}
+
+.menu-lateral ul {
+    list-style: none;
+}
+
+.menu-lateral a {
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.menu-lateral a:hover{
+    background-color: blue;
+    padding-left: 30px;
+}
+
+.menu-lateral li{
+    border-bottom: 1px solid green;
+}
+
+.menu-lateral li:last-child{
+    border-bottom: none;
+}
+
+.menu-lateral a.active{
+    background-color: rebeccapurple;
+    font-weight: bold;
+    
 }
 
 .container-menu {
